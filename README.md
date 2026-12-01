@@ -71,7 +71,7 @@ Instale também as dependências de desenvolvimento com `npm install --ignore-sc
 
 ## Equipe
 
-Gabriel Polli Perin; Yuri Kikuchi; Enzo Cayres Ferreira; Eduardo dos Santos Fernandez; Paulo Henrique Scavariello Guimarães.
+Gabriel Polli Perin; Yuri Kikuchi; Enzo Cayres Ferreira; Eduardo dos Santos Fernandez.
 
 Programação Web: Fernando Luiz de Almeida Silveira. Bancos de Dados Relacionais: Felipe Cavalaro.
 
