@@ -1,6 +1,6 @@
 # FinStart
 
-Acesse o [FinStart publicado](https://finstart-publicacao.vercel.app/). A [documentação da 4ª entrega](docs/ENTREGA-4.md) reúne a evolução do projeto, as evidências de validação e o roteiro de demonstração. Os relatórios anteriores estão no [arquivo histórico](docs/historico/).
+Acesse o [FinStart publicado](https://finstart-publicacao.vercel.app/). O [registro da entrega final](docs/ENTREGA-FINAL.md) reúne os testes e a preparação da apresentação. A [documentação da 4ª entrega](docs/ENTREGA-4.md) reúne a evolução do projeto, as evidências de validação e o roteiro de demonstração. Os relatórios anteriores estão no [arquivo histórico](docs/historico/).
 
 Plataforma web de educação financeira e planejamento para jovens. PUC-Campinas, Programação Web (2181161, conforme modelo oficial), turma 101.
 
